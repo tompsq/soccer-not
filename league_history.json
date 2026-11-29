@@ -221,25 +221,7 @@
       ]
     },
     "mid": null,
-    "close": {
-      "ts": "2026-11-29 22:20:28",
-      "time": "11-29 23:15",
-      "1X2": {
-        "home": 11.17,
-        "away": 1.24,
-        "draw": 7.22
-      },
-      "ah": [
-        1.75,
-        2.12,
-        1.813
-      ],
-      "ou": [
-        3.75,
-        1.952,
-        1.935
-      ]
-    }
+    "close": null
   },
   "西甲|celta vigo|villarreal": {
     "league": "西甲",
@@ -320,34 +302,6 @@
         2.0,
         1.826,
         2.02
-      ]
-    },
-    "mid": null,
-    "close": null
-  },
-  "意甲|udinese|fiorentina": {
-    "league": "意甲",
-    "home": "Udinese",
-    "away": "Fiorentina",
-    "kickoff": "2026-11-29T19:30",
-    "time": "11-29 19:30",
-    "early": {
-      "ts": "2026-11-16 09:28:39",
-      "time": "11-29 19:30",
-      "1X2": {
-        "home": 3.3,
-        "away": 2.12,
-        "draw": 3.65
-      },
-      "ah": [
-        0.25,
-        2.0,
-        1.855
-      ],
-      "ou": [
-        2.5,
-        1.758,
-        2.11
       ]
     },
     "mid": null,
@@ -519,25 +473,7 @@
       ]
     },
     "mid": null,
-    "close": {
-      "ts": "2026-11-29 22:20:28",
-      "time": "11-29 22:30",
-      "1X2": {
-        "home": 2.63,
-        "away": 2.64,
-        "draw": 3.76
-      },
-      "ah": [
-        0.0,
-        1.952,
-        1.971
-      ],
-      "ou": [
-        3.25,
-        2.06,
-        1.855
-      ]
-    }
+    "close": null
   },
   "德甲|hoffenheim|augsburg": {
     "league": "德甲",
@@ -761,25 +697,7 @@
       ]
     },
     "mid": null,
-    "close": {
-      "ts": "2026-11-29 22:20:28",
-      "time": "11-30 00:15",
-      "1X2": {
-        "home": 2.26,
-        "away": 3.11,
-        "draw": 3.82
-      },
-      "ah": [
-        -0.25,
-        1.98,
-        1.943
-      ],
-      "ou": [
-        3.0,
-        1.885,
-        2.03
-      ]
-    }
+    "close": null
   },
   "法甲|lyon|monaco": {
     "league": "法甲",
@@ -1927,25 +1845,7 @@
       ]
     },
     "mid": null,
-    "close": {
-      "ts": "2026-11-29 22:20:28",
-      "time": "11-29 23:00",
-      "1X2": {
-        "home": 3.54,
-        "away": 1.98,
-        "draw": 4.09
-      },
-      "ah": [
-        0.5,
-        1.917,
-        1.98
-      ],
-      "ou": [
-        3.25,
-        2.01,
-        1.877
-      ]
-    }
+    "close": null
   },
   "比甲|sint truidense|genk": {
     "league": "比甲",
@@ -2001,25 +1901,7 @@
       ]
     },
     "mid": null,
-    "close": {
-      "ts": "2026-11-29 22:20:28",
-      "time": "11-29 23:00",
-      "1X2": {
-        "home": 4.44,
-        "away": 1.746,
-        "draw": 4.26
-      },
-      "ah": [
-        0.75,
-        1.943,
-        1.962
-      ],
-      "ou": [
-        3.0,
-        2.04,
-        1.855
-      ]
-    }
+    "close": null
   },
   "比甲|standard liege|club brugge": {
     "league": "比甲",
@@ -2159,25 +2041,7 @@
       ]
     },
     "mid": null,
-    "close": {
-      "ts": "2026-11-29 22:20:28",
-      "time": "11-29 23:45",
-      "1X2": {
-        "home": 5.94,
-        "away": 1.51,
-        "draw": 4.89
-      },
-      "ah": [
-        1.25,
-        1.84,
-        2.08
-      ],
-      "ou": [
-        3.25,
-        2.04,
-        1.862
-      ]
-    }
+    "close": null
   },
   "荷甲|nec nijmegen|fc twente": {
     "league": "荷甲",
@@ -3666,6 +3530,426 @@
         2.5,
         1.885,
         1.952
+      ]
+    },
+    "mid": null,
+    "close": null
+  },
+  "英冠|bristol city|swansea city": {
+    "league": "英冠",
+    "home": "Bristol City",
+    "away": "Swansea City",
+    "kickoff": "2026-12-05T20:30",
+    "time": "12-05 20:30",
+    "early": {
+      "ts": "2026-11-29 22:50:27",
+      "time": "12-05 20:30",
+      "1X2": {
+        "home": 2.43,
+        "away": 2.9,
+        "draw": 3.45
+      },
+      "ah": [
+        -0.25,
+        2.1,
+        1.775
+      ],
+      "ou": [
+        2.5,
+        1.893,
+        1.943
+      ]
+    },
+    "mid": null,
+    "close": null
+  },
+  "英冠|stoke city|queens park rangers": {
+    "league": "英冠",
+    "home": "Stoke City",
+    "away": "Queens Park Rangers",
+    "kickoff": "2026-12-05T23:00",
+    "time": "12-05 23:00",
+    "early": {
+      "ts": "2026-11-29 22:50:27",
+      "time": "12-05 23:00",
+      "1X2": {
+        "home": 2.48,
+        "away": 3.02,
+        "draw": 3.2
+      },
+      "ah": [
+        -0.25,
+        2.12,
+        1.763
+      ],
+      "ou": [
+        2.25,
+        1.82,
+        2.03
+      ]
+    },
+    "mid": null,
+    "close": null
+  },
+  "英冠|wolverhampton|southampton": {
+    "league": "英冠",
+    "home": "Wolverhampton",
+    "away": "Southampton",
+    "kickoff": "2026-12-05T23:00",
+    "time": "12-05 23:00",
+    "early": {
+      "ts": "2026-11-29 22:50:27",
+      "time": "12-05 23:00",
+      "1X2": {
+        "home": 1.735,
+        "away": 4.54,
+        "draw": 3.93
+      },
+      "ah": [
+        -0.75,
+        1.952,
+        1.901
+      ],
+      "ou": [
+        2.75,
+        1.952,
+        1.885
+      ]
+    },
+    "mid": null,
+    "close": null
+  },
+  "英冠|charlton athletic|birmingham city": {
+    "league": "英冠",
+    "home": "Charlton Athletic",
+    "away": "Birmingham City",
+    "kickoff": "2026-12-05T23:00",
+    "time": "12-05 23:00",
+    "early": {
+      "ts": "2026-11-29 22:50:27",
+      "time": "12-05 23:00",
+      "1X2": {
+        "home": 3.9,
+        "away": 1.952,
+        "draw": 3.58
+      },
+      "ah": [
+        0.5,
+        1.901,
+        1.952
+      ],
+      "ou": [
+        2.5,
+        1.926,
+        1.901
+      ]
+    },
+    "mid": null,
+    "close": null
+  },
+  "英冠|portsmouth|west bromwich albion": {
+    "league": "英冠",
+    "home": "Portsmouth",
+    "away": "West Bromwich Albion",
+    "kickoff": "2026-12-05T23:00",
+    "time": "12-05 23:00",
+    "early": {
+      "ts": "2026-11-29 22:50:27",
+      "time": "12-05 23:00",
+      "1X2": {
+        "home": 3.39,
+        "away": 2.23,
+        "draw": 3.29
+      },
+      "ah": [
+        0.25,
+        1.943,
+        1.909
+      ],
+      "ou": [
+        2.25,
+        1.84,
+        2.0
+      ]
+    },
+    "mid": null,
+    "close": null
+  },
+  "英冠|cardiff city|lincoln city": {
+    "league": "英冠",
+    "home": "Cardiff City",
+    "away": "Lincoln City",
+    "kickoff": "2026-12-05T23:00",
+    "time": "12-05 23:00",
+    "early": {
+      "ts": "2026-11-29 22:50:27",
+      "time": "12-05 23:00",
+      "1X2": {
+        "home": 1.662,
+        "away": 4.34,
+        "draw": 4.54
+      },
+      "ah": [
+        -0.75,
+        1.847,
+        2.01
+      ],
+      "ou": [
+        3.25,
+        2.0,
+        1.847
+      ]
+    },
+    "mid": null,
+    "close": null
+  },
+  "英冠|norwich city|wrexham": {
+    "league": "英冠",
+    "home": "Norwich City",
+    "away": "Wrexham",
+    "kickoff": "2026-12-05T23:00",
+    "time": "12-05 23:00",
+    "early": {
+      "ts": "2026-11-29 22:50:27",
+      "time": "12-05 23:00",
+      "1X2": {
+        "home": 1.769,
+        "away": 4.43,
+        "draw": 3.85
+      },
+      "ah": [
+        -0.75,
+        2.0,
+        1.855
+      ],
+      "ou": [
+        2.75,
+        2.0,
+        1.84
+      ]
+    },
+    "mid": null,
+    "close": null
+  },
+  "英冠|burnley|preston north end": {
+    "league": "英冠",
+    "home": "Burnley",
+    "away": "Preston North End",
+    "kickoff": "2026-12-06T20:00",
+    "time": "12-06 20:00",
+    "early": {
+      "ts": "2026-11-29 22:50:27",
+      "time": "12-06 20:00",
+      "1X2": {
+        "home": 1.629,
+        "away": 5.02,
+        "draw": 4.18
+      },
+      "ah": [
+        -0.75,
+        1.8,
+        2.07
+      ],
+      "ou": [
+        2.75,
+        1.82,
+        2.03
+      ]
+    },
+    "mid": null,
+    "close": null
+  },
+  "苏超|falkirk|motherwell": {
+    "league": "苏超",
+    "home": "Falkirk",
+    "away": "Motherwell",
+    "kickoff": "2026-12-03T03:45",
+    "time": "12-03 03:45",
+    "early": {
+      "ts": "2026-11-29 22:50:27",
+      "time": "12-03 03:45",
+      "1X2": {
+        "home": 2.36,
+        "away": 2.82,
+        "draw": 3.71
+      },
+      "ah": [
+        -0.25,
+        2.07,
+        1.8
+      ],
+      "ou": [
+        3.0,
+        1.99,
+        1.847
+      ]
+    },
+    "mid": null,
+    "close": null
+  },
+  "苏超|kilmarnock|hibernian": {
+    "league": "苏超",
+    "home": "Kilmarnock",
+    "away": "Hibernian",
+    "kickoff": "2026-12-03T03:45",
+    "time": "12-03 03:45",
+    "early": {
+      "ts": "2026-11-29 22:50:27",
+      "time": "12-03 03:45",
+      "1X2": {
+        "home": 3.31,
+        "away": 2.07,
+        "draw": 3.79
+      },
+      "ah": [
+        0.25,
+        2.05,
+        1.82
+      ],
+      "ou": [
+        3.0,
+        1.813,
+        2.03
+      ]
+    },
+    "mid": null,
+    "close": null
+  },
+  "荷甲|telstar|groningen": {
+    "league": "荷甲",
+    "home": "Telstar",
+    "away": "Groningen",
+    "kickoff": "2026-12-05T03:00",
+    "time": "12-05 03:00",
+    "early": {
+      "ts": "2026-11-29 22:50:27",
+      "time": "12-05 03:00",
+      "1X2": {
+        "home": 2.73,
+        "away": 2.38,
+        "draw": 3.83
+      },
+      "ah": [
+        0.0,
+        2.07,
+        1.8
+      ],
+      "ou": [
+        3.25,
+        2.01,
+        1.833
+      ]
+    },
+    "mid": null,
+    "close": null
+  },
+  "荷甲|willem ii|feyenoord": {
+    "league": "荷甲",
+    "home": "Willem II",
+    "away": "Feyenoord",
+    "kickoff": "2026-12-05T23:30",
+    "time": "12-05 23:30",
+    "early": {
+      "ts": "2026-11-29 22:50:27",
+      "time": "12-05 23:30",
+      "1X2": {
+        "home": 10.89,
+        "away": 1.19,
+        "draw": 7.56
+      },
+      "ah": [
+        2.0,
+        1.926,
+        1.893
+      ],
+      "ou": [
+        3.5,
+        1.82,
+        1.99
+      ]
+    },
+    "mid": null,
+    "close": null
+  },
+  "荷甲|heerenveen|cambuur leeuwaarden": {
+    "league": "荷甲",
+    "home": "Heerenveen",
+    "away": "Cambuur Leeuwaarden",
+    "kickoff": "2026-12-06T19:15",
+    "time": "12-06 19:15",
+    "early": {
+      "ts": "2026-11-29 22:50:27",
+      "time": "12-06 19:15",
+      "1X2": {
+        "home": 1.602,
+        "away": 4.56,
+        "draw": 4.52
+      },
+      "ah": [
+        -1.0,
+        1.971,
+        1.847
+      ],
+      "ou": [
+        3.5,
+        1.893,
+        1.909
+      ]
+    },
+    "mid": null,
+    "close": null
+  },
+  "荷甲|ajax|fc utrecht": {
+    "league": "荷甲",
+    "home": "Ajax",
+    "away": "FC Utrecht",
+    "kickoff": "2026-12-06T21:30",
+    "time": "12-06 21:30",
+    "early": {
+      "ts": "2026-11-29 22:50:27",
+      "time": "12-06 21:30",
+      "1X2": {
+        "home": 1.319,
+        "away": 7.08,
+        "draw": 5.96
+      },
+      "ah": [
+        -1.5,
+        1.877,
+        1.935
+      ],
+      "ou": [
+        3.5,
+        1.943,
+        1.862
+      ]
+    },
+    "mid": null,
+    "close": null
+  },
+  "荷甲|ado den haag|excelsior": {
+    "league": "荷甲",
+    "home": "ADO Den Haag",
+    "away": "Excelsior",
+    "kickoff": "2026-12-06T23:45",
+    "time": "12-06 23:45",
+    "early": {
+      "ts": "2026-11-29 22:50:27",
+      "time": "12-06 23:45",
+      "1X2": {
+        "home": 2.33,
+        "away": 2.91,
+        "draw": 3.65
+      },
+      "ah": [
+        -0.25,
+        2.03,
+        1.826
+      ],
+      "ou": [
+        3.0,
+        2.01,
+        1.833
       ]
     },
     "mid": null,
