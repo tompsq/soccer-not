@@ -25,7 +25,25 @@
       ]
     },
     "mid": null,
-    "close": null
+    "close": {
+      "ts": "2027-01-02 19:20:36",
+      "time": "01-02 21:00",
+      "1X2": {
+        "home": 5.24,
+        "away": 1.671,
+        "draw": 4.14
+      },
+      "ah": [
+        0.75,
+        2.08,
+        1.855
+      ],
+      "ou": [
+        2.75,
+        1.935,
+        1.971
+      ]
+    }
   },
   "西甲|levante|valencia": {
     "league": "西甲",
@@ -305,7 +323,25 @@
       ]
     },
     "mid": null,
-    "close": null
+    "close": {
+      "ts": "2027-01-02 19:20:36",
+      "time": "01-02 19:30",
+      "1X2": {
+        "home": 2.91,
+        "away": 2.91,
+        "draw": 2.97
+      },
+      "ah": [
+        0.0,
+        1.962,
+        1.962
+      ],
+      "ou": [
+        2.0,
+        1.893,
+        2.02
+      ]
+    }
   },
   "意甲|torino|venezia": {
     "league": "意甲",
@@ -811,52 +847,6 @@
     "mid": null,
     "close": null
   },
-  "英超|leeds united|everton": {
-    "league": "英超",
-    "home": "Leeds United",
-    "away": "Everton",
-    "kickoff": "2027-01-02T04:00",
-    "time": "01-02 04:00",
-    "early": {
-      "ts": "2026-12-28 09:50:02",
-      "time": "01-02 04:00",
-      "1X2": {
-        "home": 1.885,
-        "away": 4.26,
-        "draw": 3.52
-      },
-      "ah": [
-        -0.5,
-        1.893,
-        1.962
-      ],
-      "ou": [
-        2.25,
-        1.862,
-        1.971
-      ]
-    },
-    "mid": null,
-    "close": {
-      "ts": "2027-01-02 03:46:57",
-      "time": "01-02 04:00",
-      "1X2": {
-        "home": 1.84,
-        "away": 4.97,
-        "draw": 3.54
-      },
-      "ah": [
-        -0.5,
-        1.847,
-        2.09
-      ],
-      "ou": [
-        2.25,
-        2.07,
-        1.847
-      ]
-    }
-  },
   "英超|brighton|manchester united": {
     "league": "英超",
     "home": "Brighton",
@@ -883,7 +873,25 @@
       ]
     },
     "mid": null,
-    "close": null
+    "close": {
+      "ts": "2027-01-02 19:20:36",
+      "time": "01-02 20:30",
+      "1X2": {
+        "home": 1.826,
+        "away": 4.08,
+        "draw": 4.21
+      },
+      "ah": [
+        -0.75,
+        2.06,
+        1.877
+      ],
+      "ou": [
+        3.25,
+        2.06,
+        1.862
+      ]
+    }
   },
   "英超|liverpool|coventry city": {
     "league": "英超",
@@ -2481,34 +2489,6 @@
     "mid": null,
     "close": null
   },
-  "英冠|burnley|sheffield united": {
-    "league": "英冠",
-    "home": "Burnley",
-    "away": "Sheffield United",
-    "kickoff": "2027-01-02T01:30",
-    "time": "01-02 01:30",
-    "early": {
-      "ts": "2026-12-31 03:35:41",
-      "time": "01-02 01:30",
-      "1X2": {
-        "home": 3.18,
-        "away": 2.27,
-        "draw": 3.43
-      },
-      "ah": [
-        0.25,
-        1.893,
-        1.962
-      ],
-      "ou": [
-        2.5,
-        1.87,
-        1.971
-      ]
-    },
-    "mid": null,
-    "close": null
-  },
   "葡超|sporting cp|santa clara": {
     "league": "葡超",
     "home": "Sporting CP",
@@ -2536,5 +2516,51 @@
     },
     "mid": null,
     "close": null
+  },
+  "苏超|dundee fc|dundee united": {
+    "league": "苏超",
+    "home": "Dundee FC",
+    "away": "Dundee United",
+    "kickoff": "2027-01-02T20:30",
+    "time": "01-02 20:30",
+    "early": {
+      "ts": "2027-01-02 19:20:36",
+      "time": "01-02 20:30",
+      "1X2": {
+        "home": 3.34,
+        "away": 2.24,
+        "draw": 3.51
+      },
+      "ah": [
+        0.25,
+        1.971,
+        1.935
+      ],
+      "ou": [
+        2.5,
+        1.847,
+        2.05
+      ]
+    },
+    "mid": null,
+    "close": {
+      "ts": "2027-01-02 19:20:36",
+      "time": "01-02 20:30",
+      "1X2": {
+        "home": 3.34,
+        "away": 2.24,
+        "draw": 3.51
+      },
+      "ah": [
+        0.25,
+        1.971,
+        1.935
+      ],
+      "ou": [
+        2.5,
+        1.847,
+        2.05
+      ]
+    }
   }
 }
